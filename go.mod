@@ -1,4 +1,4 @@
-module github.com/FurkanEmiroglu/AWSParameterStoreClient
+module github.com/FurkanEmiroglu/AWSParameterStoreClientGO
 
 go 1.25.4
 
